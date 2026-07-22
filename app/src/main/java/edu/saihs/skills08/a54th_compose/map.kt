@@ -3,4 +3,5 @@ package edu.saihs.skills08.a54th_compose
 import androidx.compose.runtime.Composable
 
 @Composable
-fun map(viewmodel: Weatherviewmodel){}
+fun map(viewmodel: Weatherviewmodel){
+}
